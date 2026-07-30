@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["StationSearchModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.stationsearch.StationSearchModule"]
+  }
+}

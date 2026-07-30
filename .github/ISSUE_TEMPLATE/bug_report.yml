@@ -1,0 +1,49 @@
+name: Bug 报告
+description: 报告闪退、后台不响、延迟或定位偏差
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App 版本 / build
+      placeholder: 例如 1.0.2 / 3
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机与系统版本
+      placeholder: 例如 Xiaomi 14 / Android 15
+    validations:
+      required: true
+  - type: dropdown
+    id: state
+    attributes:
+      label: 出问题时的状态
+      options:
+        - App 前台
+        - App 后台
+        - 手机锁屏
+        - App 已被系统清理
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: 权限与省电设置
+      description: 请写明定位、后台定位、通知、声音、振动和省电限制。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请包含提醒半径、显示距离、实际大致距离和触发延迟。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 其他信息
+      description: 上传截图前请遮挡住址、Key 和账号等隐私信息。

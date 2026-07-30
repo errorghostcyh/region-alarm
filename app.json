@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "地区闹钟",
+    "slug": "region-alarm",
+    "version": "1.0.2",
+    "scheme": "region-alarm",
+    "icon": "./assets/region-alarm-icon-gray.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "icon": "./assets/region-alarm-icon-gray.png",
+      "bundleIdentifier": "com.cyh.regionalarm",
+      "buildNumber": "2",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "地区闹钟开发版需要访问本地网络，以便从你的 Mac 加载最新代码。",
+        "NSLocationWhenInUseUsageDescription": "地区闹钟使用你当前的位置计算与提醒区域的距离，位置不会用于广告。",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "地区闹钟需要始终访问位置，以便在锁屏或后台进入提醒区域时通知你；本版本不会保存或上传移动轨迹。",
+        "UIBackgroundModes": [
+          "location"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.cyh.regionalarm",
+      "versionCode": 3,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/region-alarm-icon-gray.png",
+        "backgroundColor": "#141619"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "VIBRATE",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "地区闹钟使用你当前的位置计算与提醒区域的距离，位置不会用于广告。",
+          "locationAlwaysAndWhenInUsePermission": "地区闹钟需要始终访问位置，以便在锁屏或后台进入提醒区域时通知你；本版本不会保存或上传移动轨迹。",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      "./plugins/with-local-notifications-only",
+      [
+        "expo-notifications",
+        {
+          "color": "#EA580C",
+          "defaultChannel": "region-alarm"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "af8aeb81-c80f-47f5-946e-12fca8aac958"
+      }
+    },
+    "owner": "errorghost"
+  }
+}

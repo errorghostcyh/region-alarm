@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+.env
+.env.local
+.env.*.local
+/ios/
+/android/
+work/
+outputs/
+*.apk
+*.aab
+*.log
+.DS_Store
+.codex/
+.agents/
